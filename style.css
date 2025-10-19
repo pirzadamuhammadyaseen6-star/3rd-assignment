@@ -1,0 +1,54 @@
+.navbar{
+    display: flex;
+    color: white;
+    justify-content: end;
+    background: url(image.jfif);
+    background-repeat: no-repeat;
+    background-size: 9% 110%;
+    background-color: rgb(0, 0, 0); 
+    padding: 45px;
+}
+
+.nav-link{
+    list-style: none;
+    display: flex;
+    gap: 25px;    
+    margin: 0;
+    padding: 0;
+}
+
+.nav-link a{
+   text-decoration: none;
+   padding: 5px 10px;
+   color: white;
+}
+
+.nav-link li a:hover{  
+ background-color: rgb(0, 255, 255);
+ border-radius: 20px;
+}
+
+#khan{
+    text-align: center;
+    padding: 40px;
+    font-size: 20px;
+}
+
+#p{
+    font-size: 14px;
+    padding-left: 190px;
+    padding-right: 200px;
+}
+
+#footer{
+    text-align: center;
+    background-color: black;
+    color: aqua;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-top: 50px;
+}
+#f{
+    color: white;
+    font-size: 14px;
+}
